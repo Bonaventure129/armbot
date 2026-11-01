@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b4bac64de8a800046d7a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "armbot_msgs__py",
+					"jsonFile" : "directory-armbot_msgs__py-35349b7792aad317889d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs/armbot_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "armbot_msgs__rs",
+					"jsonFile" : "directory-armbot_msgs__rs-e1614c84a38f79bd000c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs/armbot_msgs__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "armbot_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_armbot_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_armbot_msgs_egg-8615cb04816d1bbc203f.json",
+					"name" : "ament_cmake_python_build_armbot_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_armbot_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_armbot_msgs-4e9cc4379ba9fd5b7e26.json",
+					"name" : "ament_cmake_python_symlink_armbot_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs-f60cc875ac8e5fc47643.json",
+					"name" : "armbot_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__cpp-b3b5f8c3fbd653d784e6.json",
+					"name" : "armbot_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "armbot_msgs__py::@99e43afb8ddb351504c3",
+					"jsonFile" : "target-armbot_msgs__py-6e8f2bf9c35dd4c3ce58.json",
+					"name" : "armbot_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_generator_c-47aab539cdd3e3baf659.json",
+					"name" : "armbot_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_generator_py-971c8476243a3853d7a7.json",
+					"name" : "armbot_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_generator_type_description-1778579d4613ed9c3a6b.json",
+					"name" : "armbot_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_c-3fbf59e75ac6515c1ee9.json",
+					"name" : "armbot_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_cpp-9e01859d479ae658fbda.json",
+					"name" : "armbot_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_fastrtps_c-d7fb75c8a60ef05b6a04.json",
+					"name" : "armbot_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_fastrtps_cpp-95af0b5a7b234b477c8d.json",
+					"name" : "armbot_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_introspection_c-d9126c41ec085a4ad1e0.json",
+					"name" : "armbot_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs__rosidl_typesupport_introspection_cpp-b2008dfffc5011e1f188.json",
+					"name" : "armbot_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "armbot_msgs__rs::@c63a1c9362051be093e5",
+					"jsonFile" : "target-armbot_msgs__rs-f0f16322db95f4ba0f87.json",
+					"name" : "armbot_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs_s__rosidl_typesupport_c-e3a08f8bb8f428d5e93b.json",
+					"name" : "armbot_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs_s__rosidl_typesupport_fastrtps_c-bc8579e324d8b0e108d2.json",
+					"name" : "armbot_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs_s__rosidl_typesupport_introspection_c-538ca96cfbf62511e03e.json",
+					"name" : "armbot_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "armbot_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-armbot_msgs_uninstall-a21897f48e75188dbbc5.json",
+					"name" : "armbot_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d0388d419f0c32e9f4e3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs",
+		"source" : "/home/ugbah-awele-bonaventure/armbot/src/armbot_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

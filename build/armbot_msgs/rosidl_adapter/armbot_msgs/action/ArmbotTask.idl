@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from armbot_msgs/action/ArmbotTask.action
+// generated code does not contain a copyright notice
+
+
+module armbot_msgs {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal: a command id such as \"turn_left\", \"open_gripper\", \"home\", \"stop\"")
+    struct ArmbotTask_Goal {
+      string command;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct ArmbotTask_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct ArmbotTask_Feedback {
+      string status;
+    };
+  };
+};

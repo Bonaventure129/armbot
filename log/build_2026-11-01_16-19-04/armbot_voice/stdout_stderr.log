@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating armbot_voice.egg-info
+writing armbot_voice.egg-info/PKG-INFO
+writing dependency_links to armbot_voice.egg-info/dependency_links.txt
+writing entry points to armbot_voice.egg-info/entry_points.txt
+writing requirements to armbot_voice.egg-info/requires.txt
+writing top-level names to armbot_voice.egg-info/top_level.txt
+writing manifest file 'armbot_voice.egg-info/SOURCES.txt'
+reading manifest file 'armbot_voice.egg-info/SOURCES.txt'
+writing manifest file 'armbot_voice.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/python3.12/site-packages/armbot-voice.egg-link (link to .)
+Installing task_server script to /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/armbot_voice
+Installing voice_commander script to /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/armbot_voice
+
+Installed /home/ugbah-awele-bonaventure/armbot/build/armbot_voice
+running symlink_data
+creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index
+creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index
+creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index/packages
+symbolically linking /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/resource/armbot_voice -> /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index/packages
+symbolically linking /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/package.xml -> /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/armbot_voice

@@ -1,4 +1,5 @@
 /home/ugbah-awele-bonaventure/armbot/install/armbot_controller/share/armbot_controller/config/armbot_controllers.yaml
+/home/ugbah-awele-bonaventure/armbot/install/armbot_controller/share/armbot_controller/launch/controller.launch.py
 /home/ugbah-awele-bonaventure/armbot/install/armbot_controller/share/ament_index/resource_index/package_run_dependencies/armbot_controller
 /home/ugbah-awele-bonaventure/armbot/install/armbot_controller/share/ament_index/resource_index/parent_prefix_path/armbot_controller
 /home/ugbah-awele-bonaventure/armbot/install/armbot_controller/share/armbot_controller/environment/ament_prefix_path.sh

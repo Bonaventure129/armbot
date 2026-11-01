@@ -1,0 +1,3 @@
+[console_scripts]
+task_server = armbot_voice.task_server:main
+voice_commander = armbot_voice.voice_commander:main

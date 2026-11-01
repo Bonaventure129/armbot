@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "armbot_msgs/action/ArmbotTask_Feedback",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "armbot_msgs/action/ArmbotTask_Feedback",
+      "hash_string": "RIHS01_5328dce967fe3f27696b54594074193cf8b0cfc2f3bd979d0fe33524cbb19046"
+    }
+  ]
+}

@@ -315,8 +315,8 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install(DIRECTORY "config" "DESTINATION" "share/armbot_controller")
-ament_cmake_symlink_install_directory("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" DIRECTORY "config" "DESTINATION" "share/armbot_controller")
+# install(DIRECTORY "config" "launch" "DESTINATION" "share/armbot_controller")
+ament_cmake_symlink_install_directory("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" DIRECTORY "config" "launch" "DESTINATION" "share/armbot_controller")
 
 # install(FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armbot_controller" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/armbot_controller" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

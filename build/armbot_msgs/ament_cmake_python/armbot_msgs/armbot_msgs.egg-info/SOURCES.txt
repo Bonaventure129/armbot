@@ -1,0 +1,6 @@
+setup.py
+armbot_msgs/__init__.py
+armbot_msgs.egg-info/PKG-INFO
+armbot_msgs.egg-info/SOURCES.txt
+armbot_msgs.egg-info/dependency_links.txt
+armbot_msgs.egg-info/top_level.txt

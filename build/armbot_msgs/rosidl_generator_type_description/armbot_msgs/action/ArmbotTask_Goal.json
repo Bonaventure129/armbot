@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "armbot_msgs/action/ArmbotTask_Goal",
+      "fields": [
+        {
+          "name": "command",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "armbot_msgs/action/ArmbotTask_Goal",
+      "hash_string": "RIHS01_c08238e593e14e6a4e0a30ddcc97b04c4c9a211dee33d25128e5f9993f96a7bc"
+    }
+  ]
+}

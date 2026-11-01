@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "armbot_msgs__py",
+		"source" : "/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs/armbot_msgs__py"
+	}
+}

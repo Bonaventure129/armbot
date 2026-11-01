@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<!-- Hand-written SRDF. Collision pairs are an approximation: regenerate them with the
+     MoveIt Setup Assistant (Self-Collisions tab) once you can, then merge into this file. -->
+<robot name="armbot">
+
+  <!-- Planning groups -->
+  <group name="arm">
+    <chain base_link="base_link" tip_link="gripper_tcp"/>
+  </group>
+  <!-- Only the master joint; the other gripper joints are mimic joints and follow it -->
+  <group name="gripper">
+    <joint name="centre_gear_joint"/>
+  </group>
+
+  <!-- Named states -->
+  <group_state name="home" group="arm">
+    <joint name="joint_1" value="0"/>
+    <joint name="joint_2" value="0"/>
+    <joint name="joint_3" value="0"/>
+    <joint name="joint_4" value="0"/>
+    <joint name="joint_5" value="0"/>
+  </group_state>
+  <group_state name="closed" group="gripper">
+    <joint name="centre_gear_joint" value="0"/>
+  </group_state>
+  <group_state name="open" group="gripper">
+    <joint name="centre_gear_joint" value="1.8"/>
+  </group_state>
+
+  <!-- End effector -->
+  <end_effector name="gripper" parent_link="link_5" group="gripper" parent_group="arm"/>
+
+  <!-- Robot is fixed to the world -->
+  <virtual_joint name="world_joint" type="fixed" parent_frame="world" child_link="world"/>
+
+  <!-- Collision pairs that never need checking (adjacent links and the gripper mechanism) -->
+  <disable_collisions link1="base_link" link2="link_1" reason="Adjacent"/>
+  <disable_collisions link1="link_1" link2="link_2" reason="Adjacent"/>
+  <disable_collisions link1="link_2" link2="link_3" reason="Adjacent"/>
+  <disable_collisions link1="link_3" link2="link_4" reason="Adjacent"/>
+  <disable_collisions link1="link_3" link2="link_5" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="link_5" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="centre_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="right_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="left_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="link_4" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="centre_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="right_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="left_gear" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="link_5" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="right_gear" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="left_gear" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="centre_gear" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="right_gear" link2="left_gear" reason="Adjacent"/>
+  <disable_collisions link1="right_gear" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="right_gear" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="right_gear" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="right_gear" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="left_gear" link2="right_finger" reason="Adjacent"/>
+  <disable_collisions link1="left_gear" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="left_gear" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="left_gear" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="right_finger" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="right_finger" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="right_finger" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="left_finger" link2="right_follower" reason="Adjacent"/>
+  <disable_collisions link1="left_finger" link2="left_follower" reason="Adjacent"/>
+  <disable_collisions link1="right_follower" link2="left_follower" reason="Adjacent"/>
+
+</robot>

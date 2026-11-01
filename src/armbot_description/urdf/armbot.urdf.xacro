@@ -224,7 +224,18 @@
   <xacro:mimic_joint name="left_follower_joint" parent="link_5" child="left_follower"
     xyz="0.012007 0.0137 -0.094826"
     axis="-0.013485 -0.99991 0" multiplier="${-left_ratio}"/>
-    
+
+    <!-- ===================== TOOL CENTRE POINT (MoveIt arm tip) ===================== -->
+  <!-- Point between the fingertips, expressed in link_5. PLACEHOLDER: tune it in RViz. -->
+  <link name="gripper_tcp"/>
+  <joint name="gripper_tcp_joint" type="fixed">
+    <parent link="link_5"/>
+    <child link="gripper_tcp"/>
+    <origin xyz="0.017 0.003 -0.15" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ===================== SIMULATION / CONTROL ===================== -->
+
   <xacro:include filename="$(find armbot_description)/urdf/armbot_gazebo.urdf.xacro"/>
   <xacro:include filename="$(find armbot_description)/urdf/armbot_ros2_control.xacro"/>
 

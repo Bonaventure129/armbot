@@ -1,0 +1,6 @@
+{
+  "package_name": "armbot_msgs",
+  "non_idl_tuples": [
+    "/home/ugbah-awele-bonaventure/armbot/src/armbot_msgs:action/ArmbotTask.action"
+  ]
+}
