@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "armbot_msgs/action/detail/armbot_task__struct.h"
 #include "armbot_msgs/action/detail/armbot_task__functions.h"
 #include "armbot_msgs/action/detail/armbot_task__type_support.h"
+#include "armbot_msgs/action/detail/armbot_task__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
 
 #ifdef __cplusplus

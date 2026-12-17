@@ -1,0 +1,1 @@
+/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware/ament_cmake_core/armbot_firmwareConfig-version.cmake

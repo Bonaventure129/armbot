@@ -27,7 +27,8 @@ def generate_launch_description():
                 get_package_share_directory("armbot_description"),
                 "urdf",
                 "armbot.urdf.xacro",
-            )
+            ),
+            mappings={"is_sim": is_sim}
         )
         .robot_description_semantic(file_path="config/armbot.srdf")
         .robot_description_kinematics(file_path="config/kinematics.yaml")

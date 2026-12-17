@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/libarmbot_controller.so" "TARGETS" "armbot_controller" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

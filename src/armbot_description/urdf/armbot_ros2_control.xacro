@@ -40,11 +40,18 @@
     </xacro:if>
 
     <!-- ===================== Real robot ===================== -->
-    <xacro:unless value="$(arg is_sim)">
+        <xacro:unless value="$(arg is_sim)">
       <hardware>
-        <!-- PLACEHOLDER: your own hardware interface plugin, once you write it -->
         <plugin>armbot_controller/ArmbotInterface</plugin>
-        <param name="port">/dev/ttyACM0</param>
+        <param name="port">/dev/ttyUSB0</param>
+        <param name="baud">115200</param>
+        <!-- servo angle (deg) when the joint is at 0 rad, i.e. the URDF zero pose -->
+        <param name="servo_zero">90,90,90,90,90,0</param>
+        <!-- 1 or -1: flip if the real joint moves opposite to the model -->
+        <param name="servo_direction">1,1,1,1,1,1</param>
+        <!-- never send a servo outside this range -->
+        <param name="servo_min">0,0,0,0,0,0</param>
+        <param name="servo_max">180,180,180,180,180,180</param>
       </hardware>
     </xacro:unless>
 

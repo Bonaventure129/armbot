@@ -1,0 +1,44 @@
+[0.046s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/armbot/src/armbot_firmware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware
+[0.258s] -- The C compiler identification is GNU 13.3.0
+[0.458s] -- The CXX compiler identification is GNU 13.3.0
+[0.514s] -- Detecting C compiler ABI info
+[0.974s] -- Detecting C compiler ABI info - done
+[1.017s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.022s] -- Detecting C compile features
+[1.022s] -- Detecting C compile features - done
+[1.051s] -- Detecting CXX compiler ABI info
+[1.338s] -- Detecting CXX compiler ABI info - done
+[1.380s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.381s] -- Detecting CXX compile features
+[1.382s] -- Detecting CXX compile features - done
+[1.403s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.911s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.084s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.256s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.572s] -- Added test 'lint_cmake' to check CMake code style
+[2.577s] -- Added test 'xmllint' to check XML markup files
+[2.584s] -- Configuring done (2.5s)
+[2.590s] -- Generating done (0.0s)
+[2.593s] -- Build files have been written to: /home/ugbah-awele-bonaventure/armbot/build/armbot_firmware
+[2.603s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/armbot/src/armbot_firmware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware
+[2.606s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/armbot/build/armbot_firmware -- -j8 -l8
+[2.690s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/armbot/build/armbot_firmware -- -j8 -l8
+[2.709s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/armbot/build/armbot_firmware
+[2.726s] -- Install configuration: ""
+[2.727s] -- Execute custom install script
+[2.727s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/package_run_dependencies/armbot_firmware
+[2.747s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/parent_prefix_path/armbot_firmware
+[2.767s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/ament_prefix_path.sh
+[2.787s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/ament_prefix_path.dsv
+[2.813s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/path.sh
+[2.832s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/path.dsv
+[2.853s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.bash
+[2.873s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.sh
+[2.892s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.zsh
+[2.911s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.dsv
+[2.929s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/package.dsv
+[2.948s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/packages/armbot_firmware
+[2.968s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/cmake/armbot_firmwareConfig.cmake
+[2.987s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/cmake/armbot_firmwareConfig-version.cmake
+[3.006s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/package.xml
+[3.029s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/armbot/build/armbot_firmware

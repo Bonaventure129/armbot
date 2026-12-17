@@ -197,6 +197,43 @@ armbot_controller_uninstall/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/armbot_controller_uninstall.dir/build.make CMakeFiles/armbot_controller_uninstall.dir/build
 .PHONY : armbot_controller_uninstall/fast
 
+#=============================================================================
+# Target rules for targets named armbot_controller
+
+# Build rule for target.
+armbot_controller: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 armbot_controller
+.PHONY : armbot_controller
+
+# fast build rule for target.
+armbot_controller/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/armbot_controller.dir/build.make CMakeFiles/armbot_controller.dir/build
+.PHONY : armbot_controller/fast
+
+src/armbot_interface.o: src/armbot_interface.cpp.o
+.PHONY : src/armbot_interface.o
+
+# target to build an object file
+src/armbot_interface.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/armbot_controller.dir/build.make CMakeFiles/armbot_controller.dir/src/armbot_interface.cpp.o
+.PHONY : src/armbot_interface.cpp.o
+
+src/armbot_interface.i: src/armbot_interface.cpp.i
+.PHONY : src/armbot_interface.i
+
+# target to preprocess a source file
+src/armbot_interface.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/armbot_controller.dir/build.make CMakeFiles/armbot_controller.dir/src/armbot_interface.cpp.i
+.PHONY : src/armbot_interface.cpp.i
+
+src/armbot_interface.s: src/armbot_interface.cpp.s
+.PHONY : src/armbot_interface.s
+
+# target to generate assembly for a file
+src/armbot_interface.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/armbot_controller.dir/build.make CMakeFiles/armbot_controller.dir/src/armbot_interface.cpp.s
+.PHONY : src/armbot_interface.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -212,6 +249,10 @@ help:
 	@echo "... test"
 	@echo "... armbot_controller_uninstall"
 	@echo "... uninstall"
+	@echo "... armbot_controller"
+	@echo "... src/armbot_interface.o"
+	@echo "... src/armbot_interface.i"
+	@echo "... src/armbot_interface.s"
 .PHONY : help
 
 

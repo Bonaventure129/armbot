@@ -1,0 +1,25 @@
+[3.161s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_voice': AMENT_PREFIX_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ugbah-awele-bonaventure/armbot/build/armbot_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/build --no-deps symlink_data
+[4.050s] running develop
+[4.663s] running egg_info
+[4.664s] creating armbot_voice.egg-info
+[4.712s] writing armbot_voice.egg-info/PKG-INFO
+[4.713s] writing dependency_links to armbot_voice.egg-info/dependency_links.txt
+[4.713s] writing entry points to armbot_voice.egg-info/entry_points.txt
+[4.714s] writing requirements to armbot_voice.egg-info/requires.txt
+[4.714s] writing top-level names to armbot_voice.egg-info/top_level.txt
+[4.714s] writing manifest file 'armbot_voice.egg-info/SOURCES.txt'
+[4.814s] reading manifest file 'armbot_voice.egg-info/SOURCES.txt'
+[4.815s] writing manifest file 'armbot_voice.egg-info/SOURCES.txt'
+[4.880s] running build_ext
+[4.880s] Creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/python3.12/site-packages/armbot-voice.egg-link (link to .)
+[4.882s] Installing task_server script to /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/armbot_voice
+[4.882s] Installing voice_commander script to /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/armbot_voice
+[4.883s] 
+[4.883s] Installed /home/ugbah-awele-bonaventure/armbot/build/armbot_voice
+[4.884s] running symlink_data
+[4.884s] creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index
+[4.884s] creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index
+[4.885s] creating /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index/packages
+[4.885s] symbolically linking /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/resource/armbot_voice -> /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/ament_index/resource_index/packages
+[4.885s] symbolically linking /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/package.xml -> /home/ugbah-awele-bonaventure/armbot/install/armbot_voice/share/armbot_voice
+[4.950s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_voice' returned '0': AMENT_PREFIX_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ugbah-awele-bonaventure/armbot/build/armbot_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/armbot/install/armbot_voice/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ugbah-awele-bonaventure/armbot/build/armbot_voice/build --no-deps symlink_data

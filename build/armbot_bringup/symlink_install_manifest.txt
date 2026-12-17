@@ -1,3 +1,4 @@
+/home/ugbah-awele-bonaventure/armbot/install/armbot_bringup/share/armbot_bringup/launch/real_robot.launch.py
 /home/ugbah-awele-bonaventure/armbot/install/armbot_bringup/share/armbot_bringup/launch/simulated_robot.launch.py
 /home/ugbah-awele-bonaventure/armbot/install/armbot_bringup/share/ament_index/resource_index/package_run_dependencies/armbot_bringup
 /home/ugbah-awele-bonaventure/armbot/install/armbot_bringup/share/ament_index/resource_index/parent_prefix_path/armbot_bringup

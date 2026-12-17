@@ -315,6 +315,15 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
+# install(FILES "armbot_controller.xml" "DESTINATION" "share/armbot_controller/")
+ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" FILES "armbot_controller.xml" "DESTINATION" "share/armbot_controller/")
+
+# install("TARGETS" "armbot_controller" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")
+include("/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
+
+# install(DIRECTORY "include/" "DESTINATION" "include")
+ament_cmake_symlink_install_directory("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" DIRECTORY "include/" "DESTINATION" "include")
+
 # install(DIRECTORY "config" "launch" "DESTINATION" "share/armbot_controller")
 ament_cmake_symlink_install_directory("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" DIRECTORY "config" "launch" "DESTINATION" "share/armbot_controller")
 
@@ -353,6 +362,9 @@ ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armb
 
 # install(FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/packages/armbot_controller" "DESTINATION" "share/ament_index/resource_index/packages")
 ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/packages/armbot_controller" "DESTINATION" "share/ament_index/resource_index/packages")
+
+# install(FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/armbot_controller" "DESTINATION" "share/ament_index/resource_index/hardware_interface__pluginlib__plugin")
+ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_index/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/armbot_controller" "DESTINATION" "share/ament_index/resource_index/hardware_interface__pluginlib__plugin")
 
 # install(FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_core/armbot_controllerConfig.cmake" "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_core/armbot_controllerConfig-version.cmake" "DESTINATION" "share/armbot_controller/cmake")
 ament_cmake_symlink_install_files("/home/ugbah-awele-bonaventure/armbot/src/armbot_controller" FILES "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_core/armbot_controllerConfig.cmake" "/home/ugbah-awele-bonaventure/armbot/build/armbot_controller/ament_cmake_core/armbot_controllerConfig-version.cmake" "DESTINATION" "share/armbot_controller/cmake")

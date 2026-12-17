@@ -1,0 +1,210 @@
+[0.067s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/armbot/src/armbot_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs
+[0.307s] -- The C compiler identification is GNU 13.3.0
+[0.495s] -- The CXX compiler identification is GNU 13.3.0
+[0.549s] -- Detecting C compiler ABI info
+[0.946s] -- Detecting C compiler ABI info - done
+[0.987s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.988s] -- Detecting C compile features
+[0.991s] -- Detecting C compile features - done
+[1.021s] -- Detecting CXX compiler ABI info
+[1.318s] -- Detecting CXX compiler ABI info - done
+[1.353s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.354s] -- Detecting CXX compile features
+[1.356s] -- Detecting CXX compile features - done
+[1.403s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.900s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.079s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.278s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.330s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.600s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.827s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[4.913s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[5.990s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.238s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.252s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[7.568s] -- Found PythonExtra: /usr/bin/python3  
+[8.762s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[8.967s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[8.981s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[9.082s] -- Added test 'lint_cmake' to check CMake code style
+[9.086s] -- Added test 'xmllint' to check XML markup files
+[9.096s] -- Configuring done (9.0s)
+[9.178s] -- Generating done (0.1s)
+[9.203s] -- Build files have been written to: /home/ugbah-awele-bonaventure/armbot/build/armbot_msgs
+[9.221s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/armbot/src/armbot_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs
+[9.224s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/armbot/build/armbot_msgs -- -j8 -l8
+[9.340s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[9.351s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[9.359s] [  5%] Built target ament_cmake_python_symlink_armbot_msgs
+[9.960s] [  5%] Built target armbot_msgs__rs
+[10.001s] running egg_info
+[10.003s] creating armbot_msgs.egg-info
+[10.054s] [  5%] Built target armbot_msgs__rosidl_generator_type_description
+[10.067s] writing armbot_msgs.egg-info/PKG-INFO
+[10.067s] writing dependency_links to armbot_msgs.egg-info/dependency_links.txt
+[10.068s] writing top-level names to armbot_msgs.egg-info/top_level.txt
+[10.068s] writing manifest file 'armbot_msgs.egg-info/SOURCES.txt'
+[10.077s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.099s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[10.237s] reading manifest file 'armbot_msgs.egg-info/SOURCES.txt'
+[10.238s] writing manifest file 'armbot_msgs.egg-info/SOURCES.txt'
+[10.297s] [ 11%] Built target ament_cmake_python_build_armbot_msgs_egg
+[10.962s] [ 11%] Built target armbot_msgs__cpp
+[11.059s] [ 20%] [32mBuilding C object CMakeFiles/armbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/armbot_msgs/action/detail/armbot_task__description.c.o[0m
+[11.059s] [ 20%] [32mBuilding C object CMakeFiles/armbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/armbot_msgs/action/detail/armbot_task__functions.c.o[0m
+[11.059s] [ 20%] [32mBuilding C object CMakeFiles/armbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/armbot_msgs/action/detail/armbot_task__type_support.c.o[0m
+[11.383s] [ 22%] [32m[1mLinking C shared library libarmbot_msgs__rosidl_generator_c.so[0m
+[11.466s] [ 22%] Built target armbot_msgs__rosidl_generator_c
+[11.491s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[11.497s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[11.498s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[11.500s] [ 37%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[11.501s] [ 34%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[11.501s] [ 40%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[12.479s] [ 42%] [32mBuilding CXX object CMakeFiles/armbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/armbot_msgs/action/armbot_task__type_support.cpp.o[0m
+[12.587s] [ 45%] [32mBuilding CXX object CMakeFiles/armbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/armbot_msgs/action/armbot_task__type_support.cpp.o[0m
+[12.667s] [ 48%] [32m[1mLinking CXX shared library libarmbot_msgs__rosidl_typesupport_c.so[0m
+[12.700s] [ 51%] [32mBuilding C object CMakeFiles/armbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/armbot_msgs/action/detail/armbot_task__type_support.c.o[0m
+[12.749s] [ 54%] [32mBuilding CXX object CMakeFiles/armbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/armbot_msgs/action/detail/armbot_task__type_support.cpp.o[0m
+[12.806s] [ 54%] Built target armbot_msgs__rosidl_typesupport_c
+[12.901s] [ 57%] [32m[1mLinking C shared library libarmbot_msgs__rosidl_typesupport_introspection_c.so[0m
+[12.996s] [ 57%] Built target armbot_msgs__rosidl_typesupport_introspection_c
+[13.196s] [ 60%] [32mBuilding CXX object CMakeFiles/armbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/armbot_msgs/action/detail/dds_fastrtps/armbot_task__type_support.cpp.o[0m
+[13.266s] [ 62%] [32mBuilding CXX object CMakeFiles/armbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/armbot_msgs/action/detail/armbot_task__type_support_c.cpp.o[0m
+[14.310s] [ 65%] [32m[1mLinking CXX shared library libarmbot_msgs__rosidl_typesupport_cpp.so[0m
+[14.503s] [ 65%] Built target armbot_msgs__rosidl_typesupport_cpp
+[14.957s] [ 68%] [32m[1mLinking CXX shared library libarmbot_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[15.051s] [ 71%] [32m[1mLinking CXX shared library libarmbot_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[15.133s] [ 71%] Built target armbot_msgs__rosidl_typesupport_introspection_cpp
+[15.238s] [ 71%] Built target armbot_msgs__rosidl_typesupport_fastrtps_c
+[15.476s] [ 74%] [32m[1mLinking CXX shared library libarmbot_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[15.652s] [ 74%] Built target armbot_msgs__rosidl_typesupport_fastrtps_cpp
+[15.700s] [ 74%] Built target armbot_msgs
+[15.743s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[17.060s] [ 77%] Built target armbot_msgs__py
+[17.107s] [ 80%] [32mBuilding C object CMakeFiles/armbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/armbot_msgs/action/_armbot_task_s.c.o[0m
+[17.625s] [ 82%] [32m[1mLinking C shared library libarmbot_msgs__rosidl_generator_py.so[0m
+[17.729s] [ 82%] Built target armbot_msgs__rosidl_generator_py
+[17.776s] [ 85%] [32mBuilding C object CMakeFiles/armbot_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[17.781s] [ 88%] [32mBuilding C object CMakeFiles/armbot_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[17.790s] [ 91%] [32mBuilding C object CMakeFiles/armbot_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.038s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/armbot_msgs/armbot_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[18.038s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/armbot_msgs/armbot_msgs_s__rosidl_typesupport_c.so[0m
+[18.055s] [100%] [32m[1mLinking C shared module rosidl_generator_py/armbot_msgs/armbot_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[18.105s] [100%] Built target armbot_msgs_s__rosidl_typesupport_c
+[18.114s] [100%] Built target armbot_msgs_s__rosidl_typesupport_introspection_c
+[18.123s] [100%] Built target armbot_msgs_s__rosidl_typesupport_fastrtps_c
+[18.148s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/armbot/build/armbot_msgs -- -j8 -l8
+[18.151s] Invoking command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/armbot/build/armbot_msgs
+[18.168s] -- Install configuration: ""
+[18.169s] -- Execute custom install script
+[18.170s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/ament_index/resource_index/rosidl_interfaces/armbot_msgs
+[18.189s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/action/ArmbotTask.json
+[18.209s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/armbot_task.h
+[18.227s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__functions.h
+[18.244s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__struct.h
+[18.264s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__type_support.h
+[18.282s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/msg/rosidl_generator_c__visibility_control.h
+[18.301s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/library_path.sh
+[18.319s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/library_path.dsv
+[18.337s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__rosidl_typesupport_fastrtps_c.h
+[18.356s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[18.374s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__rosidl_typesupport_introspection_c.h
+[18.392s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[18.410s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/armbot_task.hpp
+[18.428s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__builder.hpp
+[18.446s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__struct.hpp
+[18.463s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__traits.hpp
+[18.481s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__type_support.hpp
+[18.498s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[18.516s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__rosidl_typesupport_fastrtps_cpp.hpp
+[18.532s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[18.552s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/include/armbot_msgs/armbot_msgs/action/detail/armbot_task__rosidl_typesupport_introspection_cpp.hpp
+[18.570s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/pythonpath.sh
+[18.587s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/pythonpath.dsv
+[18.605s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[18.621s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[18.638s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[18.655s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[18.672s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/__init__.py
+[18.689s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_c.c
+[18.707s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[18.724s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/_armbot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[18.741s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action/__init__.py
+[18.758s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action/_armbot_task.py
+[18.776s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action/_armbot_task_s.c
+[18.793s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_c.so
+[18.811s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[18.828s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_introspection_c.so
+[18.846s] -- Up-to-date symlink: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[18.846s] -- Up-to-date symlink: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_introspection_c.so
+[18.847s] -- Up-to-date symlink: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/armbot_msgs_s__rosidl_typesupport_c.so
+[18.848s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/rust/Cargo.toml
+[18.865s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/rust/build.rs
+[18.883s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/rust/src/action.rs
+[18.900s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/rust/src/action/rmw.rs
+[18.918s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/rust/src/lib.rs
+[18.938s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/action/ArmbotTask.idl
+[18.956s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/action/ArmbotTask.action
+[18.974s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/ament_index/resource_index/package_run_dependencies/armbot_msgs
+[18.994s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/ament_index/resource_index/parent_prefix_path/armbot_msgs
+[19.015s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/ament_prefix_path.sh
+[19.034s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/ament_prefix_path.dsv
+[19.053s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/path.sh
+[19.073s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/environment/path.dsv
+[19.093s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/local_setup.bash
+[19.112s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/local_setup.sh
+[19.133s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/local_setup.zsh
+[19.153s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/local_setup.dsv
+[19.171s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/package.dsv
+[19.190s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/ament_index/resource_index/packages/armbot_msgs
+[19.210s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/rosidl_cmake-extras.cmake
+[19.231s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.255s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.274s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[19.293s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[19.312s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[19.330s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[19.349s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[19.369s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgsConfig.cmake
+[19.388s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgsConfig-version.cmake
+[19.408s] -- Symlinking: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/package.xml
+[19.428s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_generator_c.so
+[19.429s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_generator_c.so" to ""
+[19.430s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_fastrtps_c.so
+[19.431s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[19.431s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_introspection_c.so
+[19.432s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_introspection_c.so" to ""
+[19.432s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_c.so
+[19.433s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_c.so" to ""
+[19.434s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[19.435s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[19.435s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_introspection_cpp.so
+[19.436s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[19.437s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_cpp.so
+[19.438s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_typesupport_cpp.so" to ""
+[19.570s] Listing '/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs'...
+[19.570s] Compiling '/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/__init__.py'...
+[19.570s] Listing '/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action'...
+[19.570s] Compiling '/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action/__init__.py'...
+[19.571s] Compiling '/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/python3.12/site-packages/armbot_msgs/action/_armbot_task.py'...
+[19.582s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_generator_py.so
+[19.584s] -- Set non-toolchain portion of runtime path of "/home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/lib/libarmbot_msgs__rosidl_generator_py.so" to ""
+[19.584s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_generator_cExport.cmake
+[19.585s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_generator_cExport-noconfig.cmake
+[19.585s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[19.586s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[19.586s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[19.587s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[19.587s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_cExport.cmake
+[19.587s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[19.588s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_generator_cppExport.cmake
+[19.588s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[19.589s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[19.589s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[19.590s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[19.590s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_cppExport.cmake
+[19.590s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/armbot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[19.591s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_generator_pyExport.cmake
+[19.591s] -- Installing: /home/ugbah-awele-bonaventure/armbot/install/armbot_msgs/share/armbot_msgs/cmake/export_armbot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[19.597s] Invoked command in '/home/ugbah-awele-bonaventure/armbot/build/armbot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/armbot/build/armbot_msgs

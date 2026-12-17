@@ -1,0 +1,15 @@
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/package_run_dependencies/armbot_firmware
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/parent_prefix_path/armbot_firmware
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/ament_prefix_path.sh
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/ament_prefix_path.dsv
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/path.sh
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/environment/path.dsv
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.bash
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.sh
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.zsh
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/local_setup.dsv
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/package.dsv
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/ament_index/resource_index/packages/armbot_firmware
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/cmake/armbot_firmwareConfig.cmake
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/cmake/armbot_firmwareConfig-version.cmake
+/home/ugbah-awele-bonaventure/armbot/install/armbot_firmware/share/armbot_firmware/package.xml

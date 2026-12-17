@@ -1,0 +1,9 @@
+<library path="armbot_controller">
+  <class name="armbot_controller/ArmbotInterface"
+         type="armbot_controller::ArmbotInterface"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Armbot hardware interface (Arduino Uno + servos over serial)
+    </description>
+  </class>
+</library>

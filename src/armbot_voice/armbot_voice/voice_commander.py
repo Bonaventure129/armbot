@@ -42,7 +42,7 @@ class VoiceCommander(Node):
         self.require_wake = require_wake
         self.client = ActionClient(self, ArmbotTask, "armbot_task")
 
-    def handle(self, text):
+    def process_text(self, text):
         words = text.lower().replace("[unk]", " ").split()
         if not words:
             return
@@ -89,7 +89,7 @@ def text_loop(commander):
             line = input("> ")
         except EOFError:
             return
-        commander.handle(line)
+        commander.process_text(line)
 
 
 def voice_loop(commander, args):
@@ -118,7 +118,7 @@ def voice_loop(commander, args):
             if recognizer.AcceptWaveform(data):
                 text = json.loads(recognizer.Result()).get("text", "").strip()
                 if text and text != "[unk]":
-                    commander.handle(text)
+                    commander.process_text(text)
 
 
 def main():
